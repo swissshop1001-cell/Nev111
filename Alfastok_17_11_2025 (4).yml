@@ -1,0 +1,805 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2025-11-17 23:15">
+    <shop>
+        <name>Общество с ограниченной ответственностью «Альфасад»</name>
+        <company>Общество с ограниченной ответственностью «Альфасад»</company>
+        <url>https://alfastok.by/</url>
+        <currencies>
+            <currency id="BYN" rate="1" />
+        </currencies>
+        <categories>
+            <category id="34782">Товары для отдыха и туризма</category>
+                <category id="25624" parentId="34782">Газовые баллоны и горелки</category>
+                <category id="28316" parentId="34782">Мангалы</category>
+                <category id="33550" parentId="34782">Стулья, кресла для сада</category>
+                <category id="34889" parentId="34782">Тюбинги-ватрушки</category>
+            <category id="28491">Ручной инструмент</category>
+                <category id="28796" parentId="28491">Кельмы, ковши, расшивки</category>
+                <category id="31556" parentId="28491">Ключи гаечные, трубные, трещотки</category>
+                <category id="25603" parentId="28491">Кувалды, ломы, кирки</category>
+                <category id="35373" parentId="28491">Лобзики ручные</category>
+                <category id="28492" parentId="28491">Малярный инструмент, ванночки</category>
+                    <category id="31230" parentId="28492">Валики, ролики малярные, принадлежности</category>
+                    <category id="35369" parentId="28492">Ванночки малярные, чашки</category>
+                    <category id="31232" parentId="28492">Кисти</category>
+                <category id="34113" parentId="28491">Молотки, киянки</category>
+                <category id="28418" parentId="28491">Наборы инструментов</category>
+                <category id="34897" parentId="28491">Ножи, лезвия, ножницы</category>
+                <category id="25246" parentId="28491">Отвертки</category>
+                <category id="34899" parentId="28491">Пассатижи, тонкогубцы, бокорезы</category>
+                <category id="25604" parentId="28491">Пилы (ножовки)</category>
+                <category id="34896" parentId="28491">Пистолеты для герметика, монтажной пены</category>
+                <category id="31575" parentId="28491">Рубанки, штроборезы, угольники, захваты</category>
+                <category id="35372" parentId="28491">Системы хранения инструментов и расходных материалов</category>
+                <category id="34898" parentId="28491">Степлеры, заклепочники</category>
+                <category id="35720" parentId="28491">Струбцины, зажимы, пинцеты, магнитные держатели</category>
+                <category id="35371" parentId="28491">Тёрки пенополиуретановые, гладилки</category>
+                <category id="17223" parentId="28491">Топоры, колуны, топорища</category>
+                <category id="35370" parentId="28491">Шпатели</category>
+            <category id="27344">Автомобильные товары, инструменты</category>
+                <category id="33884" parentId="27344">Автомобильные насосы для перекачки топлива</category>
+                <category id="28866" parentId="27344">Автохимия</category>
+                <category id="29021" parentId="27344">Антифриз</category>
+                <category id="35085" parentId="27344">Гайковерты ручные</category>
+                <category id="33787" parentId="27344">Домкраты</category>
+                    <category id="33879" parentId="33787">Домкраты бутылочные</category>
+                    <category id="33881" parentId="33787">Домкраты винтовые, подставки</category>
+                    <category id="33880" parentId="33787">Домкраты подкатные</category>
+                <category id="33882" parentId="27344">Компрессоры автомобильные</category>
+                <category id="27019" parentId="27344">Приспособления для утапливания поршней</category>
+                <category id="33883" parentId="27344">Смазочное оборудование</category>
+                <category id="29058" parentId="27344">Устройства зарядные</category>
+                <category id="25486" parentId="27344">Щетки и скребки автомобильные</category>
+                <category id="34388" parentId="27344">Щетки стеклоочистителя</category>
+            <category id="28997">Климатическая техника</category>
+                <category id="25512" parentId="28997">Вентиляторы</category>
+                <category id="35452" parentId="28997">Водонагреватели</category>
+                    <category id="35494" parentId="35452">Накопительные ЭВН</category>
+                    <category id="35495" parentId="35452">Проточные ЭВН</category>
+                <category id="26527" parentId="28997">Газовые котлы и принадлежности</category>
+                <category id="26499" parentId="28997">Газовые проточные водонагреватели</category>
+                <category id="35492" parentId="28997">Обогреватели</category>
+                <category id="33757" parentId="28997">Электрокотлы</category>
+            <category id="31191">Товары для сельского хозяйства</category>
+                <category id="8741" parentId="31191">Кормоизмельчители</category>
+                    <category id="30595" parentId="8741">Кормоизмельчители BRADO</category>
+                    <category id="30593" parentId="8741">Кормоизмельчители РФ</category>
+                <category id="30961" parentId="31191">Доильные аппараты</category>
+                <category id="30596" parentId="31191">Запчасти для кормоизмельчителей РФ</category>
+                <category id="31168" parentId="31191">Запчасти к доильным аппаратам РФ</category>
+                <category id="31167" parentId="31191">Запчасти к сепараторам, маслобойкам РФ</category>
+                <category id="30959" parentId="31191">Принадлежности</category>
+                <category id="30956" parentId="31191">Сепараторы, маслобойки</category>
+                <category id="32242" parentId="31191">Удобрения</category>
+            <category id="7024">Строительное оборудование</category>
+                <category id="319" parentId="7024">Бетоносмесители</category>
+                <category id="901" parentId="7024">Виброплиты</category>
+                <category id="34935" parentId="7024">Измерительный инструмент</category>
+                    <category id="27190" parentId="34935">Видеоэндоскопы</category>
+                    <category id="35366" parentId="34935">Гидроуровни</category>
+                    <category id="35113" parentId="34935">Дальномеры лазерные</category>
+                    <category id="35117" parentId="34935">Мультиметры, тестеры, детекторы</category>
+                    <category id="27167" parentId="34935">Пирометры, тепловизоры</category>
+                    <category id="35114" parentId="34935">Рулетки, мерные ленты, угольники</category>
+                    <category id="35115" parentId="34935">Угломеры, уровни электронные</category>
+                    <category id="35116" parentId="34935">Уровни лазерные и принадлежности</category>
+                <category id="35247" parentId="7024">Лестницы</category>
+                    <category id="25589" parentId="35247">Лестницы секционные</category>
+                    <category id="25591" parentId="35247">Лестницы-помосты</category>
+                    <category id="25588" parentId="35247">Лестницы-стремянки</category>
+                    <category id="25590" parentId="35247">Лестницы-трансформеры</category>
+                    <category id="26235" parentId="35247">Принадлежности для лестниц</category>
+                <category id="3009" parentId="7024">Мусоропровод</category>
+                <category id="3538" parentId="7024">Подмости</category>
+                <category id="4098" parentId="7024">Рукава штукатурные, соединения, хомуты</category>
+                <category id="31553" parentId="7024">Тележки грузовые самоходные</category>
+                <category id="1255" parentId="7024">Электростанции (генераторы)</category>
+                    <category id="27303" parentId="1255">Инверторные Генераторы</category>
+            <category id="4585">Садовая техника</category>
+                <category id="2997" parentId="4585">Культиваторы и мотоблоки, принадлежности</category>
+                    <category id="16309" parentId="2997">Культиваторы бензиновые</category>
+                    <category id="16307" parentId="2997">Колёса, камеры, покрышки для культиваторов и мотоблоков</category>
+                    <category id="18131" parentId="2997">Культиваторы электрические</category>
+                    <category id="11395" parentId="2997">Культиваторы + колеса (комплект)</category>
+                    <category id="3248" parentId="2997">Навесное оборудование для культиваторов и мотоблоков</category>
+                    <category id="16315" parentId="2997">Ступицы и фрезы для культиваторов и мотоблоков</category>
+                <category id="5158" parentId="4585">Тачки, тележки, принадлежности</category>
+                    <category id="16332" parentId="5158">Тачки</category>
+                    <category id="16333" parentId="5158">Тележки</category>
+                    <category id="29679" parentId="5158">Велоприцепы</category>
+                    <category id="16334" parentId="5158">Колёса, покрышки, камеры для тачек, тележек</category>
+                    <category id="1959" parentId="5158">Кузова для тачек</category>
+                    <category id="17697" parentId="5158">Монтажные наборы для тачек</category>
+                    <category id="16335" parentId="5158">Подшипники для тачек</category>
+                <category id="2995" parentId="4585">Мотокосы и триммеры, принадлежности и запасные части</category>
+                    <category id="8884" parentId="2995">Мотокосы</category>
+                    <category id="8885" parentId="2995">Триммеры электрические</category>
+                    <category id="34651" parentId="2995">Триммеры аккумуляторные</category>
+                    <category id="16321" parentId="2995">Головки триммерные</category>
+                    <category id="19463" parentId="2995">Ёмкости для топливных смесей</category>
+                    <category id="16320" parentId="2995">Запасные части для мотокос</category>
+                    <category id="16323" parentId="2995">Леска косильная для мотокос, кусторезов, триммеров</category>
+                    <category id="15648" parentId="2995">Насадки для мотокос</category>
+                    <category id="16324" parentId="2995">Ножи, диски для мотокос, триммеров</category>
+                    <category id="16325" parentId="2995">Ремни наплечные для мотокос, триммеров</category>
+                <category id="7680" parentId="4585">Бензопилы и принадлежности</category>
+                    <category id="22219" parentId="7680">Бензопилы</category>
+                    <category id="21650" parentId="7680">Запасные части для бензопил</category>
+                    <category id="28834" parentId="7680">Цепи</category>
+                <category id="25701" parentId="4585">Электропилы</category>
+                <category id="10502" parentId="4585">Аккумуляторные цепные пилы</category>
+                <category id="8112" parentId="4585">Мотопомпы</category>
+                <category id="7541" parentId="4585">Насосы и принадлежности</category>
+                    <category id="19629" parentId="7541">Насосы дренажно-фекальные</category>
+                    <category id="19628" parentId="7541">Насосные станции</category>
+                    <category id="19630" parentId="7541">Насосы дренажные</category>
+                    <category id="26940" parentId="7541">Насосы скважинные</category>
+                    <category id="24050" parentId="7541">Насосы поверхностные</category>
+                    <category id="29515" parentId="7541">Насосы циркуляционные</category>
+                    <category id="27574" parentId="7541">Гидроаккумуляторы</category>
+                    <category id="29691" parentId="7541">Рукава напорные и принадлежности</category>
+                <category id="12051" parentId="4585">Газонокосилки</category>
+                    <category id="26566" parentId="12051">Газонокосилки аккумуляторные</category>
+                    <category id="21493" parentId="12051">Газонокосилки бензиновые</category>
+                    <category id="21494" parentId="12051">Газонокосилки электрические</category>
+                <category id="1389" parentId="4585">Двигатели бензиновые и принадлежности</category>
+                    <category id="17572" parentId="1389">Двигатели бензиновые</category>
+                    <category id="18093" parentId="1389">Запасные части для двигателей</category>
+                <category id="23045" parentId="4585">Мойки (очистители) высокого давления</category>
+                    <category id="34463" parentId="23045">Аксессуары для моек высокого давления</category>
+                <category id="16669" parentId="4585">Опрыскиватели</category>
+                <category id="26485" parentId="4585">Секаторы, ножницы аккумуляторные</category>
+                <category id="27766" parentId="4585">Бордюры и сетка садовая</category>
+                <category id="35532" parentId="4585">Дровоколы</category>
+                <category id="8161" parentId="4585">Капельный полив</category>
+                    <category id="24161" parentId="8161">Капельный полив - комплектующие</category>
+                    <category id="24160" parentId="8161">Капельный полив - наборы</category>
+                <category id="16329" parentId="4585">Парники, спанбонд, геотекстиль, принадлежности</category>
+                    <category id="30990" parentId="16329">Парники и принадлежности</category>
+                    <category id="30989" parentId="16329">Спанбонд, геотекстиль</category>
+                <category id="7775" parentId="4585">Поливочные системы и шланги</category>
+                <category id="33362" parentId="4585">Разбрасыватели-сеялки</category>
+                <category id="4804" parentId="4585">Снегоочистители</category>
+            <category id="4667">Сварочное оборудование и материалы</category>
+                <category id="35718" parentId="4667">Аппараты для пайки, сварки</category>
+                <category id="8113" parentId="4667">Инверторы</category>
+                <category id="8115" parentId="4667">Полуавтоматы</category>
+                <category id="7677" parentId="4667">Принадлежности для сварочного оборудования</category>
+                <category id="4671" parentId="4667">Сварочная проволока и электроды</category>
+                <category id="7678" parentId="4667">Сварочные маски</category>
+            <category id="2202">Пневмооборудование</category>
+                <category id="21644" parentId="2202">Быстросъемы</category>
+                <category id="2205" parentId="2202">Компрессоры</category>
+                    <category id="9143" parentId="2205">Компрессоры безмасляные</category>
+                    <category id="10244" parentId="2205">Компрессоры с прямым приводом</category>
+                    <category id="10243" parentId="2205">Компрессоры с ременным приводом</category>
+                <category id="8117" parentId="2202">Краскораспылители</category>
+                <category id="3484" parentId="2202">Пневмоинструмент прочий</category>
+                <category id="26998" parentId="2202">Фильтры воздушные и принадлежности</category>
+                <category id="8119" parentId="2202">Шланги пневматические</category>
+            <category id="6032">Электроинструмент и принадлежности</category>
+                <category id="8124" parentId="6032">Углошлифмашины (болгарки)</category>
+                <category id="33685" parentId="6032">Аккумуляторные гайковерты</category>
+                <category id="8121" parentId="6032">Аккумуляторные дрели-шуруповёрты</category>
+                <category id="8122" parentId="6032">Аккумуляторы и зарядные устройства</category>
+                <category id="32349" parentId="6032">Электроотвертки</category>
+                <category id="8128" parentId="6032">Перфораторы</category>
+                <category id="8127" parentId="6032">Лобзики и комплектующие</category>
+                <category id="8129" parentId="6032">Пилы циркулярные</category>
+                <category id="8125" parentId="6032">Дрели ударные</category>
+                <category id="21737" parentId="6032">Краскораспылители электрические</category>
+                <category id="8126" parentId="6032">Сетевые шуруповёрты</category>
+                <category id="10082" parentId="6032">Фены строительные</category>
+                <category id="10084" parentId="6032">Граверы</category>
+                <category id="28079" parentId="6032">Станки точильные</category>
+                <category id="19617" parentId="6032">Фрезерные машины вертикальные</category>
+                <category id="14454" parentId="6032">Торцовочные пилы</category>
+                <category id="8123" parentId="6032">Шлифмашины и принадлежности</category>
+                    <category id="27688" parentId="8123">Ленточные шлифмашины</category>
+                    <category id="28077" parentId="8123">Эксцентриковые шлифмашины</category>
+                <category id="16116" parentId="6032">Рубанки электрические</category>
+                <category id="26897" parentId="6032">Оснастка к электроинструменту</category>
+                    <category id="28781" parentId="26897">Биты, головки</category>
+                    <category id="26066" parentId="26897">Кордщетки</category>
+                    <category id="28780" parentId="26897">Насадки для электроинструмента</category>
+                    <category id="25245" parentId="26897">Сверла, экстракторы, зенкеры</category>
+                <category id="23049" parentId="6032">Пылесосы профессиональные</category>
+                <category id="34112" parentId="6032">Миксеры строительные</category>
+                <category id="35473" parentId="6032">Реноваторы</category>
+                <category id="35474" parentId="6032">Полировальные машины</category>
+                <category id="25248" parentId="6032">Клеевые пистолеты</category>
+                <category id="25249" parentId="6032">Пилы сабельные (электроножовки)</category>
+                <category id="26176" parentId="6032">Штроборезы</category>
+                <category id="25968" parentId="6032">Виброприсоски</category>
+            <category id="12710">Расходные материалы</category>
+                <category id="27291" parentId="12710">Алмазные круги и чашки</category>
+                <category id="26405" parentId="12710">Добавки для бетона и растворов</category>
+                <category id="34179" parentId="12710">Защитные пленки укрывные</category>
+                <category id="16234" parentId="12710">Круги отрезные, обдирочные, лепестковые</category>
+                <category id="34165" parentId="12710">Ленты монтажные</category>
+                    <category id="34171" parentId="34165">Двусторонние ленты</category>
+                    <category id="32604" parentId="34165">Изоленты</category>
+                    <category id="34169" parentId="34165">Лента малярная, ПВХ, серпянка</category>
+                    <category id="34166" parentId="34165">Ленты сигнальные</category>
+                    <category id="34170" parentId="34165">Ленты упаковочные (скотч)</category>
+                    <category id="34167" parentId="34165">Спецленты односторонние</category>
+                <category id="16448" parentId="12710">Масла моторные, трансмиссионные, компрессорные, для смазки цепей</category>
+                    <category id="12712" parentId="16448">Масла моторные 2-тактные</category>
+                    <category id="12711" parentId="16448">Масла моторные 4-тактные</category>
+                    <category id="14229" parentId="16448">Масло для смазки пильных цепей</category>
+                    <category id="14364" parentId="16448">Масло компрессорное, масло для пневмоинструмента</category>
+                    <category id="13184" parentId="16448">Масло трансмиссионное</category>
+                <category id="34174" parentId="12710">Отделочные товары</category>
+                    <category id="34177" parentId="34174">Пленки, сетки москитные для окон и дверей</category>
+                    <category id="34175" parentId="34174">Уплотнители для окон и дверей</category>
+                <category id="14181" parentId="12710">Смазка, герметики, клей</category>
+                <category id="34669" parentId="12710">Стретч-пленка</category>
+                <category id="13447" parentId="12710">Фильтры воздушные, свечи зажигания</category>
+            <category id="16188">Хозтовары</category>
+                <category id="16597" parentId="16188">Ведра и тазы строительные</category>
+                <category id="16203" parentId="16188">Ведра, тазы, ванны оцинкованные</category>
+                <category id="33750" parentId="16188">Ветошь</category>
+                <category id="16767" parentId="16188">Гвозди, шурупы</category>
+                    <category id="27882" parentId="16767">Болты, гайки</category>
+                    <category id="27881" parentId="16767">Гвозди</category>
+                        <category id="33242" parentId="27881">Крупная фасовка</category>
+                        <category id="27883" parentId="27881">Мелкая фасовка</category>
+                    <category id="26741" parentId="16767">Мелкая фасовка</category>
+                        <category id="27884" parentId="26741">Шурупы, саморезы (мелкая фасовка)</category>
+                    <category id="27223" parentId="16767">Саморезы</category>
+                        <category id="33238" parentId="27223">Саморезы гипсокартон-дерево</category>
+                        <category id="33237" parentId="27223">Саморезы гипсокартон-металл</category>
+                        <category id="33241" parentId="27223">Саморезы кровельные</category>
+                        <category id="33239" parentId="27223">Саморезы с прессшайбой, острый</category>
+                        <category id="33240" parentId="27223">Саморезы с прессшайбой, сверло</category>
+                        <category id="27880" parentId="27223">Саморезы универсальные</category>
+                    <category id="34243" parentId="16767">Шпильки</category>
+                <category id="17049" parentId="16188">Грабли, метлы, секаторы, лейки, плодосъемники, косы, вилы, буры</category>
+                <category id="16451" parentId="16188">Грунты для посадки, торф, соль</category>
+                <category id="17383" parentId="16188">Замки навесные</category>
+                <category id="27635" parentId="16188">Инструмент для обработки почвы</category>
+                <category id="16189" parentId="16188">Канистры, воронки</category>
+                <category id="25625" parentId="16188">Клей, холодная сварка, антиклей</category>
+                <category id="16645" parentId="16188">Лопаты</category>
+                    <category id="24628" parentId="16645">Лопаты строительные, садово-огородные</category>
+                    <category id="24629" parentId="16645">Снегоуборочные лопаты</category>
+                <category id="16228" parentId="16188">Мешки, пакеты для мусора</category>
+                <category id="26623" parentId="16188">Мультиинструмент</category>
+                <category id="24888" parentId="16188">Напильники, ручки для напильников</category>
+                <category id="17129" parentId="16188">Пленка</category>
+                <category id="16341" parentId="16188">Сетевые фильтры, удлинители</category>
+                <category id="17355" parentId="16188">Стяжка кабельная</category>
+                <category id="28200" parentId="16188">Товары для уборки</category>
+                <category id="16474" parentId="16188">Черенки для лопат, граблей</category>
+                <category id="28730" parentId="16188">Шнуры, фалы, шпагат</category>
+            <category id="16305">Средства индивидуальной защиты и спецодежда</category>
+                <category id="34172" parentId="16305">Дождевики</category>
+                <category id="16306" parentId="16305">Краги, рукавицы</category>
+                <category id="16182" parentId="16305">Перчатки</category>
+                <category id="17510" parentId="16305">Сапоги</category>
+                <category id="24017" parentId="16305">Спецодежда, чехлы, комбинезоны</category>
+                <category id="16626" parentId="16305">Средства защиты головы, зрения, слуха</category>
+                <category id="16709" parentId="16305">Средства защиты органов дыхания</category>
+                <category id="16621" parentId="16305">Фартуки, нарукавники, наколенники</category>
+            <category id="1619">Запчасти для инструмента</category>
+                <category id="28959" parentId="1619">Запчасти для аккум. и зарядных устройств</category>
+                <category id="25708" parentId="1619">Запчасти к пневмооборудованию</category>
+                    <category id="2203" parentId="00-00025708">Компрессоры З</category>
+                        <category id="32971" parentId="2203">#Старые позиции</category>
+                        <category id="35559" parentId="2203">Компрессоры безмасляные</category>
+                        <category id="35558" parentId="2203">Компрессоры с прямым приводом</category>
+                        <category id="35557" parentId="2203">Компрессоры с ременным приводом</category>
+                <category id="25707" parentId="1619">Запчасти на садовую технику</category>
+                    <category id="27658" parentId="00-00025707">Аэратор/Скарификатор</category>
+                        <category id="27659" parentId="00-00027658">SKIPER AS400 (FULLAS)(2025)</category>
+                    <category id="283" parentId="00-00025707">Бензопила</category>
+                    <category id="27635" parentId="00-00025707">Газонокосилки аккумуляторные</category>
+                        <category id="27636" parentId="00-00027635">KATANA KW430 (FULLAS)(2025)</category>
+                        <category id="31566" parentId="00-00027635">SKIPER KW320 (FULLAS)(2026)</category>
+                        <category id="31567" parentId="00-00027635">SKIPER KW380 (FULLAS)(2026)</category>
+                        <category id="31568" parentId="00-00027635">SKIPER SW480 (FULLAS)(2026)</category>
+                    <category id="24488" parentId="00-00025707">Газонокосилки бензиновые</category>
+                        <category id="35650" parentId="24488">#Старые позиции</category>
+                        <category id="25428" parentId="24488">SKIPER GW401  (дв.LC1P65FE-3  123см3)</category>
+                        <category id="25519" parentId="24488">SKIPER GW401S (самоходная, дв.LC1P65FE 139см3)</category>
+                        <category id="27025" parentId="24488">SKIPER GW402S (самоход, Loncin 4 лс) (CHANGJIANG) (2025)</category>
+                        <category id="34682" parentId="24488">SKIPER GW421S (самоходная, LC1P65FE 139 см3)</category>
+                        <category id="35753" parentId="24488">SKIPER GW461 (ручная,дв LC1P65FE-3, 123 см3)</category>
+                        <category id="25601" parentId="24488">SKIPER GW461S (самоходная, дв.LC1P65FE 139см3)</category>
+                        <category id="35793" parentId="24488">SKIPER GW462S (самоходная, дв.LC1P65FE 139см3)</category>
+                        <category id="27256" parentId="24488">SKIPER GW463S (46 см, самох, Loncin 4лс) (CHANGJIANG) (2025)</category>
+                        <category id="25721" parentId="24488">SKIPER GW511S (самоходная, дв.LC1P65FE-2  166см3)</category>
+                        <category id="27353" parentId="24488">SKIPER GW512S (самоход, Loncin 4 лс) (CHANGJIANG) (2025)</category>
+                        <category id="33643" parentId="24488">SKIPER GW550 (двигатель DV200 56 СМ, 6 Л.С., ЛЕСОЧНАЯ, РУЧНОЕ ПЕРЕМ,СТАЛ. ДЕКА)</category>
+                        <category id="30391" parentId="24488">Универсальный аналог</category>
+                    <category id="13051" parentId="00-00025707">Газонокосилки электрические</category>
+                        <category id="13052" parentId="13051">SKIPER EL3215</category>
+                        <category id="34661" parentId="13051">SKIPER EL3518 (WB)</category>
+                        <category id="13053" parentId="13051">SKIPER EL3820</category>
+                        <category id="34662" parentId="13051">SKIPER EL3825 (WB)</category>
+                    <category id="1452" parentId="00-00025707">ДВС</category>
+                        <category id="25703" parentId="1452">#Старые позиции</category>
+                        <category id="33660" parentId="1452">DV200 ( Газонокосилка GW550)</category>
+                        <category id="18516" parentId="1452">DVO130 (Газонокосилка GW 400)</category>
+                        <category id="29268" parentId="1452">DVO150 (Культиватор GW 400)</category>
+                        <category id="18334" parentId="1452">DVO160 (Газонокосилка 460S)</category>
+                        <category id="18335" parentId="1452">DVO175 (Газонокосилка 460S)</category>
+                        <category id="33624" parentId="1452">LONCIN</category>
+                        <category id="1456" parentId="1452">ДВС 168F (68х54мм, 196сс, 6,5лс)</category>
+                        <category id="8577" parentId="1452">ДВС 168F-2 (68х45мм, 163сс, 5,5лс)</category>
+                        <category id="1461" parentId="1452">ДВС 170F</category>
+                        <category id="8723" parentId="1452">ДВС 177F</category>
+                        <category id="1457" parentId="1452">ДВС 188F</category>
+                        <category id="9191" parentId="1452">ДВС 190F</category>
+                        <category id="7275" parentId="1452">ДВС 192F</category>
+                    <category id="9195" parentId="00-00025707">Измельчители BFC-185 (A,B,C)</category>
+                        <category id="33580" parentId="9195">Измельчитель зерна BRADO BFC-185 (A,B,C)</category>
+                    <category id="27721" parentId="00-00025707">Культиваторы HAOFA (2025)</category>
+                        <category id="27778" parentId="00-00027721">SKIPER SK-850S/BRADO GM-850S (HAOFA)(2025)</category>
+                        <category id="27722" parentId="00-00027721">SKIPER SK1000S/SK1400S/SK1600S/SK1800S (HAOFA)(2025)</category>
+                    <category id="35537" parentId="00-00025707">Культиваторы HWASDAN (SP-720,SP-720S,SP-650,SP-800)</category>
+                        <category id="29474" parentId="35537">SKIPER SP-650</category>
+                        <category id="30110" parentId="35537">SKIPER SP-720</category>
+                        <category id="29936" parentId="35537">SKIPER SP-720S</category>
+                        <category id="29385" parentId="35537">SKIPER SP-800</category>
+                    <category id="2517" parentId="00-00025707">Культиваторы бензиновые YAOHU,FULLAS</category>
+                        <category id="35536" parentId="2517">#Старые позиции</category>
+                        <category id="29510" parentId="2517">BRADO GM-850</category>
+                        <category id="24982" parentId="2517">SKIPER VT-400</category>
+                        <category id="20646" parentId="2517">Культиваторы Skiper GT/Brado GT</category>
+                        <category id="35599" parentId="2517">Культиваторы Skiper SP/Brado SP</category>
+                        <category id="35600" parentId="2517">Культиваторы Spec SP/ Skiper SP (старые позиции)</category>
+                        <category id="35525" parentId="2517">Расходники</category>
+                    <category id="18719" parentId="00-00025707">Культиваторы электрические</category>
+                        <category id="18721" parentId="18719">Skiper ET5000</category>
+                        <category id="18720" parentId="18719">Skiper ET7000</category>
+                        <category id="33468" parentId="18719">Skiper ET9000</category>
+                    <category id="34194" parentId="00-00025707">Мойки высокого давления</category>
+                        <category id="34195" parentId="34194">SKIPER PM-135</category>
+                        <category id="34196" parentId="34194">SKIPER PM-150</category>
+                        <category id="34197" parentId="34194">SKIPER PM-165</category>
+                        <category id="34198" parentId="34194">SKIPER PM-180</category>
+                        <category id="34199" parentId="34194">SKIPER PM-200 PRO</category>
+                    <category id="2998" parentId="00-00025707">Мотопомпа</category>
+                        <category id="8416" parentId="2998">LT20CX</category>
+                        <category id="8434" parentId="2998">LT30CX</category>
+                        <category id="15377" parentId="2998">LT30CXD</category>
+                    <category id="7716" parentId="00-00025707">Насосы</category>
+                        <category id="32897" parentId="7716">#Старые позиции</category>
+                        <category id="35641" parentId="7716">Насосы дренажно-фекальные</category>
+                        <category id="25256" parentId="7716">Насосы дренажные</category>
+                        <category id="35645" parentId="7716">Насосы поверхностные</category>
+                        <category id="35640" parentId="7716">Насосы циркуляционные</category>
+                        <category id="35642" parentId="7716">Станции водоснабжения автоматические</category>
+                    <category id="25107" parentId="00-00025707">Пилы цепные аккумуляторные</category>
+                        <category id="25108" parentId="00-00025107">AP2107</category>
+                        <category id="25111" parentId="00-00025107">AP2109-PRO</category>
+                        <category id="31425" parentId="00-00025107">AP3207</category>
+                        <category id="31429" parentId="00-00025107">AP3209</category>
+                        <category id="25113" parentId="00-00025107">DT2103-PRO</category>
+                    <category id="29196" parentId="00-00025707">Секаторы аккумуляторные</category>
+                    <category id="31322" parentId="00-00025707">Тепловые пушки</category>
+                        <category id="31324" parentId="00-00031322">Газовые</category>
+                        <category id="31323" parentId="00-00031322">Дизельные</category>
+                    <category id="5303" parentId="00-00025707">Триммер бензиновый</category>
+                        <category id="25704" parentId="5303">#Старые позиции</category>
+                        <category id="13248" parentId="5303">DARC DA2001/2401</category>
+                        <category id="7688" parentId="5303">GT2000/2200</category>
+                        <category id="15421" parentId="5303">SKIPER GTP2100/2400 легкий пуск</category>
+                        <category id="26878" parentId="5303">SKIPER GTP2101/2401 легкий пуск</category>
+                        <category id="36269" parentId="5303">SKIPER GTP2502</category>
+                        <category id="9309" parentId="5303">SPEC SP2101/2501</category>
+                    <category id="16713" parentId="00-00025707">Триммер электрический</category>
+                        <category id="25539" parentId="16713">#Старые позиции</category>
+                        <category id="15727" parentId="16713">SKIPER TE5000</category>
+                        <category id="15798" parentId="16713">SKIPER TE7000</category>
+                        <category id="15865" parentId="16713">SKIPER TE8000</category>
+                    <category id="31524" parentId="00-00025707">Триммеры аккумуляторные</category>
+                        <category id="31525" parentId="00-00031524">KATANA BT-1201</category>
+                        <category id="31526" parentId="00-00031524">KATANA BT-1202</category>
+                        <category id="31527" parentId="00-00031524">KATANA BT-1203</category>
+                <category id="4668" parentId="1619">Запчасти на сварочное оборудование</category>
+                    <category id="28847" parentId="4668">#####</category>
+                    <category id="31025" parentId="4668">Сварочные маски</category>
+                <category id="25705" parentId="1619">Запчасти на строительное оборудование</category>
+                    <category id="16660" parentId="00-00025705">Бетоносмесители З</category>
+                        <category id="8949" parentId="16660">Бетоносмесители SKIPER (CK), BRADO (BR)</category>
+                        <category id="324" parentId="16660">Бетоносмесители SKIPER (СМ)</category>
+                        <category id="12722" parentId="16660">Бетоносмесители SKIPER (Х) / SPEC (X)</category>
+                    <category id="899" parentId="00-00025705">Виброплиты З</category>
+                        <category id="35475" parentId="899">#Старые позиции</category>
+                        <category id="4583" parentId="899">C-60</category>
+                        <category id="4584" parentId="899">C-90</category>
+                        <category id="9547" parentId="899">С-120</category>
+                        <category id="4579" parentId="899">С-140</category>
+                        <category id="4580" parentId="899">С-160</category>
+                    <category id="1256" parentId="00-00025705">Генератор (электростанция)</category>
+                        <category id="25888" parentId="1256">#Старые позиции</category>
+                        <category id="30768" parentId="1256">SBK BG4100</category>
+                        <category id="30838" parentId="1256">SBK BG4600</category>
+                        <category id="34312" parentId="1256">Генератор SBK BG9500EW (7.5кВт) (012)</category>
+                        <category id="33033" parentId="1256">Генераторы LT3600/3900/4000/4500 (018)</category>
+                        <category id="33034" parentId="1256">Генераторы LT5500/6000/6500/7000/8000/9000 (018)</category>
+                        <category id="30442" parentId="1256">Инверторный генератор SKIPER HW3500i</category>
+                        <category id="30454" parentId="1256">Инверторный генератор SKIPER HW5000i</category>
+                <category id="11676" parentId="1619">РБ (заказы)</category>
+                    <category id="11677" parentId="11676">Бензопила</category>
+                    <category id="11678" parentId="11676">Бетоносмесители</category>
+                    <category id="12353" parentId="11676">Вибраторы</category>
+                    <category id="11682" parentId="11676">Виброплиты</category>
+                    <category id="28138" parentId="11676">Газонокосилки</category>
+                    <category id="11683" parentId="11676">Генераторы</category>
+                    <category id="11684" parentId="11676">ДВС</category>
+                    <category id="27992" parentId="11676">Для сервиса</category>
+                    <category id="11686" parentId="11676">Компрессоры</category>
+                    <category id="11688" parentId="11676">Культиваторы</category>
+                    <category id="11691" parentId="11676">Мотопомпа</category>
+                    <category id="11693" parentId="11676">Насосы</category>
+                    <category id="11695" parentId="11676">Расходные материалы</category>
+                    <category id="11690" parentId="11676">Ремни, подшипники</category>
+                    <category id="11689" parentId="11676">Сальники, манжеты</category>
+                    <category id="11698" parentId="11676">Сварочное оборудование</category>
+                    <category id="11703" parentId="11676">Триммер</category>
+                    <category id="11705" parentId="11676">Электроинструмент</category>
+                <category id="7121" parentId="1619">Электроинструмент З</category>
+                    <category id="8062" parentId="7121">Виброшлифмашина</category>
+                        <category id="8063" parentId="8062">Виброшлифмашина SAN2001</category>
+                    <category id="26924" parentId="7121">Гайковерт аккумуляторный</category>
+                    <category id="26924" parentId="7121">Гайковерт аккумуляторный</category>
+                    <category id="26923" parentId="7121">Гайковерт аккумуляторный</category>
+                        <category id="26924" parentId="00-00026923">KATANA UG9400/9401 (WOSAI)(2025)</category>
+                    <category id="10318" parentId="7121">Гравер</category>
+                        <category id="10319" parentId="10318">SPEС SMG1840</category>
+                        <category id="24542" parentId="10318">Гравер электрический KATANA GE2500</category>
+                    <category id="7123" parentId="7121">Дрель ударная</category>
+                        <category id="7234" parentId="7123">R1630</category>
+                        <category id="17236" parentId="7123">Дрель ударная KATANA ID7000</category>
+                        <category id="24359" parentId="7123">Дрель ударная KATANA ID7100/KATANA ID8100</category>
+                        <category id="7862" parentId="7123">Дрель ударная SID6013</category>
+                        <category id="31943" parentId="7123">Дрель ударная SPEC ID6100</category>
+                        <category id="24394" parentId="7123">Дрель-шуруповерт KATANA SH5000</category>
+                        <category id="24418" parentId="7123">Дрель-шуруповерт KATANA SH6000</category>
+                        <category id="13825" parentId="7123">Дрель-шуруповерт KJSH1001</category>
+                        <category id="7821" parentId="7123">Дрель-шуруповерт SHD3510</category>
+                        <category id="9020" parentId="7123">Дрель-шуруповерт SHD5010</category>
+                    <category id="28793" parentId="7121">Краскораспылитель электрический</category>
+                        <category id="29633" parentId="28793">Краскораспылитель  электрический KATANA EPS4000</category>
+                        <category id="29634" parentId="28793">Краскораспылитель электрический KATANA EPS5000</category>
+                    <category id="8095" parentId="7121">Лобзик электрический</category>
+                        <category id="26966" parentId="8095">Лобзик электрический KATANA AL8350S/AL8351S (WOSAI)(2025)</category>
+                        <category id="13853" parentId="8095">Лобзик электрический KATANA Japan LZ1001LS</category>
+                        <category id="13913" parentId="8095">Лобзик электрический KATANA Japan LZ6500</category>
+                        <category id="26216" parentId="8095">Лобзик электрический KATANA LZ1002 PRO</category>
+                        <category id="26031" parentId="8095">Лобзик электрический KATANA LZ7500 PRO</category>
+                        <category id="8096" parentId="8095">Лобзик электрический Spec SJS6565</category>
+                    <category id="7122" parentId="7121">Перфораторы</category>
+                        <category id="32245" parentId="7122">SPEC PU4500F</category>
+                        <category id="18838" parentId="7122">Перфоратор KATANA HD6100F</category>
+                        <category id="18836" parentId="7122">Перфоратор KATANA HD8000F</category>
+                        <category id="18839" parentId="7122">Перфоратор KATANA HD8100F</category>
+                        <category id="15067" parentId="7122">Перфоратор KATANA Japan PU9515F (Makita2470)</category>
+                        <category id="27494" parentId="7122">Перфоратор KATANA PU4500F/45001F</category>
+                        <category id="26939" parentId="7122">Перфоратор KATANA RH6500/6501 (WOSAI)(2025)</category>
+                        <category id="7909" parentId="7122">Перфоратор R2626</category>
+                        <category id="7908" parentId="7122">Перфоратор SRH7024F/KATANA Japan PU7524F/BOSCH 2-24DSR</category>
+                        <category id="7910" parentId="7122">Перфоратор SRH9028F/KATANA Japan PU9528F/KATANA PU4500F/BOSCH 2-26</category>
+                    <category id="14751" parentId="7121">Пила торцовочная</category>
+                        <category id="14752" parentId="14751">Торцовочная пила MS2000</category>
+                        <category id="14753" parentId="14751">Торцовочная пила MS3000</category>
+                    <category id="33214" parentId="7121">Пила цепная аккумуляторная</category>
+                        <category id="33215" parentId="33214">Пила цепная аккумуляторная AP2106</category>
+                    <category id="8506" parentId="7121">Пилы циркулярные</category>
+                        <category id="35178" parentId="8506">Пила циркулярная CS2600</category>
+                        <category id="25961" parentId="8506">Циркулярная пила KCS2900</category>
+                        <category id="14661" parentId="8506">Циркулярная пила KJCS2800</category>
+                        <category id="8507" parentId="8506">Циркулярная пила SCS1419</category>
+                    <category id="16122" parentId="7121">Рубанок электрический</category>
+                        <category id="16123" parentId="16122">Рубанок электрический KATANA RB6000</category>
+                        <category id="19470" parentId="16122">Рубанок электрический KATANA RB8500</category>
+                    <category id="7124" parentId="7121">УШМ болгарки</category>
+                        <category id="30518" parentId="7124">KATANA HD line AG5501S-1 PRO</category>
+                        <category id="7231" parentId="7124">R5030</category>
+                        <category id="7232" parentId="7124">R9020</category>
+                        <category id="7233" parentId="7124">R9558</category>
+                        <category id="27916" parentId="7124">SPEC BG5000D</category>
+                        <category id="24299" parentId="7124">Двуручная угловая шлифовальная машина KATANA BG9500S</category>
+                        <category id="7886" parentId="7124">Двуручная углошлифмашина SAG2523S</category>
+                        <category id="26958" parentId="7124">Одноручная аккумуляторная углошлифмашина KATANA BAG8080/8081 (WOSAI)(2025)</category>
+                        <category id="24179" parentId="7124">Одноручная угловая шлифовальная машина KATANA BG5000</category>
+                        <category id="30402" parentId="7124">Одноручная угловая шлифовальная машина KATANA BG5000-1</category>
+                        <category id="24242" parentId="7124">Одноручная угловая шлифовальная машина KATANA BG7000R</category>
+                        <category id="25139" parentId="7124">Одноручная угловая шлифовальная машина KATANA HD line AG3000 PRO</category>
+                        <category id="30598" parentId="7124">Одноручная угловая шлифовальная машина KATANA HD line AG3000-1 PRO</category>
+                        <category id="25188" parentId="7124">Одноручная угловая шлифовальная машина KATANA HD line AG5500S PRO /AG5501S PRO</category>
+                        <category id="25238" parentId="7124">Одноручная угловая шлифовальная машина KATANA HD line AG7000S PRO</category>
+                        <category id="9045" parentId="7124">Одноручная углошлифмашина SAG1513</category>
+                        <category id="7836" parentId="7124">Одноручная углошлифмашина SAG7513</category>
+                        <category id="16917" parentId="7124">Угловая шлифовальная машина KATANA HD line AG5500S/AG5501S</category>
+                        <category id="16970" parentId="7124">Угловая шлифовальная машина KATANA HD line AG7000S</category>
+                        <category id="13970" parentId="7124">Угловая шлифовальная машина KATANA Japan BG1300/BG1400</category>
+                        <category id="14024" parentId="7124">Угловая шлифовальная машина KATANA Japan BG1301/BG1401</category>
+                        <category id="14069" parentId="7124">Угловая шлифовальная машина KATANA Japan BG1302R/BG1402R</category>
+                        <category id="14116" parentId="7124">Угловая шлифовальная машина KATANA Japan BG1303R/BG1403R</category>
+                        <category id="14557" parentId="7124">Угловая шлифовальная машина KATANA Japan KAG3000</category>
+                        <category id="14611" parentId="7124">Угловая шлифовальная машина KATANA Japan KAG3500S</category>
+                    <category id="10335" parentId="7121">Фен строительный</category>
+                        <category id="33179" parentId="10335">Фен строительный KATANA FS2000</category>
+                        <category id="15941" parentId="10335">Фен строительный KATANA FS3000/KATANA FS3002 (2 скорости)</category>
+                        <category id="24513" parentId="10335">Фен строительный KATANA FS3003 (3 скорости)</category>
+                        <category id="15942" parentId="10335">Фен строительный KATANA FS5000 (дисплей)</category>
+                        <category id="10336" parentId="10335">Фен строительный Spec SHG1650</category>
+                    <category id="25924" parentId="7121">Фрезер</category>
+                        <category id="25925" parentId="25924">Фрезер вертикальный KATANA FK2000</category>
+                    <category id="10413" parentId="7121">Шлифмашина ленточная</category>
+                        <category id="25832" parentId="10413">Шлифмашина ленточная KATANA LS5200</category>
+                        <category id="10414" parentId="10413">Шлифмашина ленточная Spec SBS9076</category>
+                    <category id="10359" parentId="7121">Шлифмашина эксцентриковая</category>
+                        <category id="10360" parentId="10359">Шлифмашина эксцентриковая Spec SES3313</category>
+                        <category id="35172" parentId="10359">Эксцентриковая шлифмашина Katana OS7000</category>
+                    <category id="7125" parentId="7121">Шуруповерты</category>
+                        <category id="27617" parentId="7125">BRADO DF410B/420B (WOSAI)(2025)</category>
+                        <category id="16067" parentId="7125">DARC DF330D</category>
+                        <category id="27063" parentId="7125">KATANA BCD 5001/5501 (WOSAI)(2025)</category>
+                        <category id="29611" parentId="7125">Katana CD 3000/3500</category>
+                        <category id="27070" parentId="7125">KATANA CD 3001/3501 (WOSAI)(2025)</category>
+                        <category id="27624" parentId="7125">KATANA CD2000/2500 (WOSAI)(2025)</category>
+                        <category id="29579" parentId="7125">Katana HD Line BCD 5000/5500</category>
+                        <category id="19279" parentId="7125">KATANA PROdrive 1215</category>
+                        <category id="19260" parentId="7125">KATANA PROdrive 1220</category>
+                        <category id="19316" parentId="7125">KATANA PROdrive 1415</category>
+                        <category id="19335" parentId="7125">KATANA PROdrive 1815</category>
+                        <category id="19353" parentId="7125">KATANA PROdrive 1820</category>
+                        <category id="7229" parentId="7125">R-HP330</category>
+                        <category id="7230" parentId="7125">R6391</category>
+                        <category id="19196" parentId="7125">SKIPER CS2000</category>
+                        <category id="19215" parentId="7125">SKIPER CS2600</category>
+                        <category id="19234" parentId="7125">SKIPER CS2800</category>
+                        <category id="19386" parentId="7125">SKIPER CS3600i</category>
+                        <category id="16046" parentId="7125">SKIPER DF330-14/BRADO DF330X</category>
+                        <category id="16001" parentId="7125">SKIPER DF347-14/BRADO DF347X</category>
+                        <category id="16024" parentId="7125">SKIPER DF357-18/BRADO DF357X</category>
+                        <category id="13011" parentId="7125">SKIPER DF367</category>
+                        <category id="13012" parentId="7125">SKIPER DF367М</category>
+                        <category id="33006" parentId="7125">SPEC DF210S/220S</category>
+                        <category id="9739" parentId="7125">SPEC DF310 Pro/BRADO DF310B</category>
+                        <category id="27630" parentId="7125">SPEC DF320S/310S (WOSAI)(2025)</category>
+                        <category id="7662" parentId="7125">SPEC DF330PRO/BRADO DF330B</category>
+                        <category id="9746" parentId="7125">SPEC DF347 PRO/BRADO DF347B</category>
+                        <category id="9752" parentId="7125">SPEC DF357 PRO/BRADO DF357B</category>
+                    <category id="11439" parentId="7121">Электропила</category>
+                        <category id="35066" parentId="11439">Katana ES2000A</category>
+                        <category id="35067" parentId="11439">Katana ES2400S</category>
+                        <category id="11440" parentId="11439">SKIPER ES1800A/KANANA EP6000/6001</category>
+                        <category id="11441" parentId="11439">SKIPER ES2000A</category>
+                        <category id="11442" parentId="11439">SKIPER ES2000S/KANANA EP6800/6801</category>
+            <category id="27553">Сантехника и вентиляция</category>
+                <category id="27975" parentId="00-00027553">Полотенцесушители</category>
+                <category id="27555" parentId="00-00027553">Смесители</category>
+                <category id="27554" parentId="00-00027553">Электровентиляторы</category>
+            <category id="28953">Услуги и работы</category>
+                <category id="29221" parentId="00-00028953">Услуги сервис-центр (партнерские)</category>
+                    <category id="29223" parentId="00-00029221">Бензопила</category>
+                    <category id="29244" parentId="00-00029221">Бетоносмеситель</category>
+                    <category id="29263" parentId="00-00029221">Виброплита</category>
+                    <category id="29281" parentId="00-00029221">Газонокосилка бензиновая</category>
+                    <category id="29289" parentId="00-00029221">Газонокосилка электрическая</category>
+                    <category id="29301" parentId="00-00029221">Генератор (электростанция)</category>
+                    <category id="29322" parentId="00-00029221">Гидравлическая тележка (рохля)</category>
+                    <category id="29325" parentId="00-00029221">ДВС</category>
+                    <category id="29362" parentId="00-00029221">Дрель</category>
+                    <category id="29372" parentId="00-00029221">Заточной станок</category>
+                    <category id="29376" parentId="00-00029221">Компрессор маслянный, безмасленный</category>
+                    <category id="29411" parentId="00-00029221">Кормоизмельчитель</category>
+                    <category id="29421" parentId="00-00029221">Краскораспылитель</category>
+                    <category id="29425" parentId="00-00029221">Культиватор бензиновый</category>
+                    <category id="29448" parentId="00-00029221">Культиватор электрический</category>
+                    <category id="29461" parentId="00-00029221">Лобзик</category>
+                    <category id="31739" parentId="00-00029221">Мойка высокого давления</category>
+                    <category id="29473" parentId="00-00029221">Мотокоса</category>
+                    <category id="29498" parentId="00-00029221">Мотопомпа</category>
+                    <category id="29506" parentId="00-00029221">Нагреватель воздуха газовый</category>
+                    <category id="29509" parentId="00-00029221">Нагреватель воздуха электрический</category>
+                    <category id="29514" parentId="00-00029221">Насос вибрационный</category>
+                    <category id="29518" parentId="00-00029221">Насос дренажно-фекальный</category>
+                    <category id="29530" parentId="00-00029221">Насос погружной для чистой воды</category>
+                    <category id="29536" parentId="00-00029221">Перфоратор</category>
+                    <category id="29549" parentId="00-00029221">Пила циркулярная</category>
+                    <category id="29730" parentId="00-00029221">Пила электрическая</category>
+                    <category id="29560" parentId="00-00029221">Плиткорез</category>
+                    <category id="29563" parentId="00-00029221">Рубанок электрический</category>
+                    <category id="29567" parentId="00-00029221">Сварочная маска</category>
+                    <category id="29573" parentId="00-00029221">Сварочное оборудование</category>
+                    <category id="31782" parentId="00-00029221">Секатор аккумуляторный</category>
+                    <category id="29657" parentId="00-00029221">Станция водоснабжения</category>
+                    <category id="29674" parentId="00-00029221">Таль электрическая</category>
+                    <category id="29676" parentId="00-00029221">Триммер электрический</category>
+                    <category id="29687" parentId="00-00029221">Углошлифмашина (болгарка)</category>
+                    <category id="29700" parentId="00-00029221">Фен строительный</category>
+                    <category id="29710" parentId="00-00029221">Шлифовальная машина</category>
+                    <category id="29721" parentId="00-00029221">Шуруповерт аккумуляторный</category>
+        </categories>
+        <offers>
+            <offer available="true" id="15037">
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15037_00.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15037_01.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15037_02.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15037_03.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15037_04.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15037_05.jpg</picture>
+                <name>Бетоносмеситель SBK SX-130 (130л., 900 Вт., 220В)</name>
+                <price>694.19</price>
+                <currencyId>BYN</currencyId>
+                <categoryId>319</categoryId>
+                <description>Бетоносмеситель гравитационного типа с продолжительным режимом работы предназначен для приготовления бетонных и строительных смесей на площадках с небольшим объемом бетонных и отделочных работ при строительстве домов, дач, гаражей, ремонте зданий, производстве тротуарной плитки и т.д.</description>
+                <announce>- Усиленные закрытые подшипники для долгой эксплуатации.
+- Армированный приводной ручейковый ремень.
+- Бак устойчив к деформациям и механическим повреждениям благодаря нанесению порошковой краски.
+- Электромагнитный выключатель. Бетоносмеситель не включится при отключении и восстановлении электричества в сети.
+- Надежный асинхронный двигатель с термозащитой не требует обслуживания на протяжении всего срока эксплуатации.
+- Фиксация барабана под любым углом для удобной разгрузки.
+- Усиленная рама для трудных условий эксплуатации.
+- Высокая мобильность за счет наличия больших транспортировочных колес и ручки.</announce>
+                <barcode>4812561012905</barcode>
+                <tn-ved-code>8474310001</tn-ved-code>
+                <vendorCode>SSX130.00</vendorCode>
+                <vendor>Tiya International Co., Ltd. B12B, Shenye Centre, 9 Shandong Road, Qingdao 266071, China</vendor>
+                <brand>SBK</brand>
+                <dimensions>58/74/44.5</dimensions>
+                <weight>43</weight>
+                <country_of_origin>Китай</country_of_origin>
+                    <param name="Напряжение питающей сети, В">230</param>
+                    <param name="Чугунный венец">Да</param>
+                    <param name="Уровень шума, Дб">94</param>
+                    <param name="Объем готовой смеси, л">90</param>
+                    <param name="Мощность двигателя, Вт">900</param>
+                    <param name="Вместимость барабана, л">130</param>
+            </offer>
+            <offer available="true" id="15038">
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15038_00.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15038_01.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15038_02.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15038_03.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15038_04.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/15038_05.jpg</picture>
+                <name>Бетоносмеситель SBK SX-155 (155л., 950 Вт., 220В)</name>
+                <price>792</price>
+                <currencyId>BYN</currencyId>
+                <categoryId>319</categoryId>
+                <description>Бетоносмеситель гравитационного типа с продолжительным режимом работы предназначен для приготовления бетонных и строительных смесей на площадках с небольшим объемом бетонных и отделочных работ при строительстве домов, дач, гаражей, ремонте зданий, производстве тротуарной плитки и т.д.</description>
+                <announce>- Усиленные закрытые подшипники для долгой эксплуатации.
+- Армированный приводной ручейковый ремень.
+- Бак устойчив к деформациям и механическим повреждениям благодаря нанесению порошковой краски.
+- Электромагнитный выключатель. Бетоносмеситель не включится при отключении и восстановлении электричества в сети.
+- Надежный асинхронный двигатель с термозащитой не требует обслуживания на протяжении всего срока эксплуатации.
+- Фиксация барабана под любым углом для удобной разгрузки.
+- Усиленная рама для трудных условий эксплуатации.
+- Высокая мобильность за счет наличия больших транспортировочных колес и ручки.</announce>
+                <barcode>4812561012912</barcode>
+                <tn-ved-code>8474310001</tn-ved-code>
+                <vendorCode>SSX155.00</vendorCode>
+                <vendor>Tiya International Co., Ltd. B12B, Shenye Centre, 9 Shandong Road, Qingdao 266071, China</vendor>
+                <brand>SBK</brand>
+                <dimensions>69/77/47</dimensions>
+                <weight>46</weight>
+                <country_of_origin>Китай</country_of_origin>
+                    <param name="Напряжение питающей сети, В">230</param>
+                    <param name="Чугунный венец">Да</param>
+                    <param name="Уровень шума, Дб">93</param>
+                    <param name="Объем готовой смеси, л">108</param>
+                    <param name="Мощность двигателя, Вт">950</param>
+                    <param name="Вместимость барабана, л">155</param>
+            </offer>
+            <offer available="true" id="10632">
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_00.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_01.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_02.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_03.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_04.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_05.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10632_06.jpg</picture>
+                <name>Бетоносмеситель SKIPER CM-150 (150л., 700Вт., 220В)</name>
+                <price>868.86</price>
+                <currencyId>BYN</currencyId>
+                <categoryId>319</categoryId>
+                <description>Бетоносмеситель гравитационного типа с продолжительным режимом работы предназначен для приготовления бетонных и строительных смесей на площадках с небольшим объемом бетонных и отделочных работ при строительстве домов, дач, гаражей, ремонте зданий, производстве тротуарной плитки и т.д.</description>
+                <announce>- Усиленные закрытые подшипники для долгой эксплуатации.
+- Армированный приводной ручейковый ремень.
+- Бак устойчив к деформациям и механическим повреждениям благодаря нанесению порошковой краски. - Электромагнитный выключатель. Бетоносмеситель не включится при отключении и восстановлении электричества в сети. 
+- Надежный асинхронный двигатель с термозащитой не требует обслуживания на протяжении всего срока эксплуатации. 
+- Фиксация барабана под любым углом для удобной разгрузки.
+- Усиленная рама для трудных условий эксплуатации. 
+- Высокая мобильность за счет наличия больших транспортировочных колес и ручки.
+- Венец и ведущая шестерня выполнены чугуна высокой прочности, что продлевает срок службы бетоносмесителя.
+
+ - Ручной механизм опрокидывания барабана.</announce>
+                <barcode>4812561003996</barcode>
+                <tn-ved-code>8474310001</tn-ved-code>
+                <vendorCode>SCM150.00</vendorCode>
+                <vendor>Tiya International Co., Ltd. B12B, Shenye Centre, 9 Shandong Road, Qingdao 266071, China</vendor>
+                <brand>SKIPER</brand>
+                <dimensions>69/77/47</dimensions>
+                <weight>46</weight>
+                <country_of_origin>Китай</country_of_origin>
+                    <param name="Напряжение питающей сети, В">230</param>
+                    <param name="Чугунный венец">Да</param>
+                    <param name="Уровень шума, Дб">90</param>
+                    <param name="Объем готовой смеси, л">100</param>
+                    <param name="Мощность двигателя, Вт">700</param>
+                    <param name="Вместимость барабана, л">150</param>
+            </offer>
+            <offer available="true" id="10634">
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_00.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_01.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_02.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_03.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_04.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_05.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/10634_06.jpg</picture>
+                <name>Бетоносмеситель SKIPER CM-165 (165л., 700Вт., 220В)</name>
+                <price>887.04</price>
+                <currencyId>BYN</currencyId>
+                <categoryId>319</categoryId>
+                <description>Бетоносмеситель гравитационного типа с продолжительным режимом работы предназначен для приготовления бетонных и строительных смесей на площадках с небольшим объемом бетонных и отделочных работ при строительстве домов, дач, гаражей, ремонте зданий, производстве тротуарной плитки и т.д.</description>
+                <announce>- Усиленные закрытые подшипники для долгой эксплуатации.
+- Армированный приводной ручейковый ремень.
+- Бак устойчив к деформациям и механическим повреждениям благодаря нанесению порошковой краски. 
+  - Электромагнитный выключатель. Бетоносмеситель не включится при отключении и восстановлении электричества в сети. 
+- Надежный асинхронный двигатель с термозащитой не требует обслуживания на протяжении всего срока эксплуатации.  
+- Фиксация барабана под любым углом для удобной разгрузки.
+- Усиленная рама для трудных условий эксплуатации. 
+- Высокая мобильность за счет наличия больших транспортировочных колес и ручки.
+- Венец и ведущая шестерня выполнены чугуна высокой прочности, что продлевает срок службы бетоносмесителя.
+- Ножной механизм опрокидывания барабана.</announce>
+                <barcode>4812561004009</barcode>
+                <tn-ved-code>8474310001</tn-ved-code>
+                <vendorCode>SCM165.00</vendorCode>
+                <vendor>Tiya International Co., Ltd. B12B, Shenye Centre, 9 Shandong Road, Qingdao 266071, China</vendor>
+                <brand>SKIPER</brand>
+                <dimensions>73.5/77/44</dimensions>
+                <weight>55.2</weight>
+                <country_of_origin>Китай</country_of_origin>
+                    <param name="Напряжение питающей сети, В">230</param>
+                    <param name="Чугунный венец">Да</param>
+                    <param name="Уровень шума, Дб">93</param>
+                    <param name="Объем готовой смеси, л">125</param>
+                    <param name="Мощность двигателя, Вт">700</param>
+                    <param name="Вместимость барабана, л">165</param>
+            </offer>
+            <offer available="true" id="18264">
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/18264_00.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/18264_01.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/18264_02.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/18264_03.jpg</picture>
+                    <picture>https://www.alfastok.by/storage/ut_1c8/item-images/18264_04.jpg</picture>
+                <name>Бетоносмеситель SKIPER  CM-70 (70л, 375 Вт, 220В)</name>
+                <price>657.39</price>
+                <currencyId>BYN</currencyId>
+                <categoryId>319</categoryId>
+                <description>Бетоносмеситель гравитационного типа с продолжительным режимом работы предназначен для приготовления бетонных и строительных смесей на площадках с небольшим объемом бетонных и отделочных работ при строительстве домов, дач, гаражей, ремонте зданий, производстве тротуарной плитки и т.д.</description>
+                <announce>- Усиленные закрытые подшипники для долгой эксплуатации.
+- Армированный приводной ручейковый ремень.
+- Бак устойчив к деформациям и механическим повреждениям благодаря нанесению порошковой краски. 
+  - Электромагнитный выключатель. Бетоносмеситель не включится при отключении и восстановлении электричества в сети. 
+- Надежный асинхронный двигатель с термозащитой не требует обслуживания на протяжении всего срока эксплуатации.  
+- Фиксация барабана под любым углом для удобной разгрузки.
+- Усиленная рама для трудных условий эксплуатации. 
+- Высокая мобильность за счет наличия больших транспортировочных колес и ручки.</announce>
+                <barcode>4812561003972</barcode>
+                <tn-ved-code>8474310001</tn-ved-code>
+                <vendorCode>SCM70.00</vendorCode>
+                <vendor>Tiya International Co., Ltd. B12B, Shenye Centre, 9 Shandong Road, Qingdao 266071, China</vendor>
+                <brand>SKIPER</brand>
+                <dimensions>57.5/61.5/37</dimensions>
+                <weight>27.6</weight>
+                <country_of_origin>Китай</country_of_origin>
+                    <param name="Напряжение питающей сети, В">230</param>
+                    <param name="Чугунный венец">Да</param>
+                    <param name="Уровень шума, Дб">97</param>
+                    <param name="Объем готовой смеси, л">45</param>
+                    <param name="Мощность двигателя, Вт">375</param>
+                    <param name="Вместимость барабана, л">70</param>
+            </offer>
+        </offers>
+        </shop>
+        </yml_catalog>
